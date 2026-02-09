@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1075122426007",
+    "project_id": "device-streaming-1af0d2b0",
+    "storage_bucket": "device-streaming-1af0d2b0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1075122426007:android:1da906917b26a6165059d2",
+        "android_client_info": {
+          "package_name": "com.example.e_commerce_website"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKT6f5J8MMcmfaVAfJ7uDwwGtGZ8ag_Tc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
